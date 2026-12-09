@@ -95,6 +95,8 @@ Memory layers enable agents to persist context across sessions.
 
 Frameworks for building and coordinating multi-agent systems.
 
+- **[ProPR](https://github.com/integry/propr)** - Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests. *Checked: 2026-12-09*
+
 - **[LangGraph](https://github.com/langchain-ai/langgraph)** - Production-grade stateful agent orchestration from LangChain. Directed cyclic graphs, checkpointing, human-in-the-loop. Industry standard for complex workflows. *Checked: 2026-08-16*
 
 - **[CrewAI](https://github.com/crewaiinc/crewai/)** - Open-source Python framework for role-based agent teams. Crews (autonomous collaboration) + Flows (event-driven control). Fast prototyping for content and research. *Checked: 2026-08-16*

@@ -137,6 +137,8 @@ Platforms for running agents in production.
 
 - **[Render](https://render.com/)** - Unified cloud with static sites, web services, databases. Flat pricing, automatic deploys from Git. *Checked: 2026-08-16*
 
+- **[Agent Barn](https://github.com/aai-labs/agent-barn)** - Self-hosted control plane that runs Hermes and OpenClaw agent runtimes on Kubernetes with Helm, giving a team Slack, Teams, Telegram, Discord and email access and recording every conversation, tool call, log and cost. Apache-2.0. *Checked: 2026-12-13*
+
 ---
 
 ## Agent Development Tools

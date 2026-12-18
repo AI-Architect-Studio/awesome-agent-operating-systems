@@ -3,6 +3,16 @@
 **Decision date:** 2026-07-18  
 **Estate decision:** keep Hermes Kanban as the default local task-control substrate. Keep Paperclip stopped and credential-free until its published package clears the security gate and a governance-only experiment proves value beyond Hermes.
 
+> **Amendment 2026-12-08 — the hold reason expired; the hold still stands.** A clean-consumer audit of
+> `paperclipai@2026.1207.0` no longer resolves `undici@5.29.0` (`@cursor/sdk@1.5.5` dropped the
+> `@connectrpc/connect-node` chain). It reports 0 critical, 5 high, 3 moderate, all transitive and all
+> in the `@vercel/cli-config` / `svix` path rather than the agent execution path. The July blocker is
+> cleared; issue #9794 is open but stale. The decision in this document is unchanged because its
+> grounds were never only the audit: Hermes Kanban still owns the task primitives, and no governance
+> experiment has run. What replaces the old gate is
+> [paperclip-promotion-gate-2026-12-08.md](paperclip-promotion-gate-2026-12-08.md), with G1–G7 and a
+> stop condition written before the measurement. Statement below superseded for accuracy only.
+
 ## Evidence used
 
 This is not a feature-list comparison. It combines two isolated executions:
@@ -24,7 +34,10 @@ The decision has now been exercised as a bounded three-card Hermes workflow rath
 
 The canonical identity is [`ctid:v1:agentic-tech-landscape:paperclip-promotion-gate`](../data/control-plane-task-identities/paperclip-promotion-gate.json). Its fail-closed validator reconciles the exact Hermes board/tasks, both upstream GitHub issues, and the enabled script-only Hermes cron owner. The daily watcher performs a fresh clean-consumer audit even when the package version is unchanged, stays silent when the combined upstream-and-audit fingerprint is unchanged, and starts no service, gateway, worker, or production action.
 
-Paperclip remains `not-integrated` with `executionAuthority: false`. The current fresh audit still resolves `undici@5.29.0` and therefore remains `HOLD`.
+Paperclip remains `not-integrated` with `executionAuthority: false`. The audit that justified the
+original hold no longer applies (`undici@5.29.0` is absent from `2026.1207.0`); the status is still
+`HOLD` on the seven gates in [paperclip-promotion-gate-2026-12-08.md](paperclip-promotion-gate-2026-12-08.md),
+of which only G2 has been partially measured.
 
 ## Proven control baseline
 

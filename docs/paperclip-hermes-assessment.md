@@ -2,6 +2,13 @@
 
 **Decision (2026-07-18): the isolated smoke passed, but credential wiring is on security hold. Keep Hermes Kanban as the active task-control substrate and do not make Paperclip a Starlight system of record.**
 
+> **Status 2026-12-08:** the specific dependency finding that produced this hold (`undici@5.29.0`
+> through the Cursor Cloud adapter) is absent from `paperclipai@2026.1207.0`. The decision is not
+> withdrawn; its gate has been replaced by
+> [paperclip-promotion-gate-2026-12-08.md](paperclip-promotion-gate-2026-12-08.md). Sections below
+> about the July package version are kept as the record of what was measured then, not as current
+> facts.
+
 Paperclip is not a replacement for Hermes Agent. It is a complementary **organizational control plane** that already ships native `hermes_local` and `hermes_gateway` adapters. Hermes remains the execution/runtime plane; Paperclip can add goals, org structure, issue ownership, approvals, budgets, cost rollups and an operator UI.
 
 ## Executive verdict

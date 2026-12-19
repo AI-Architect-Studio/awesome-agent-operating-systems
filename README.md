@@ -77,6 +77,8 @@ MCP is the standard for connecting agents to external data sources and tools.
 
 - **[MCP Specification](https://modelcontextprotocol.io/)** - Open protocol for connecting AI systems to data sources. Backed by Anthropic, GitHub, Microsoft. *Checked: 2026-08-16*
 
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth read-only Streamable HTTP clinical and nutrition MCP server (`https://healthvietnam.com/mcp`, 12 tools covering 37 stateless calculators, medical hubs, and Vietnam healthcare directory) paired with 5 `SKILL.md` skills and 16 free WHO Asia-Pacific tools across a 15-language directory. CC BY 4.0. *Checked: 2026-12-19*
+
 ---
 
 ## Memory Systems

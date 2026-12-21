@@ -79,6 +79,8 @@ MCP is the standard for connecting agents to external data sources and tools.
 
 - **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth read-only Streamable HTTP clinical and nutrition MCP server (`https://healthvietnam.com/mcp`, 12 tools covering 37 stateless calculators, medical hubs, and Vietnam healthcare directory) paired with 5 `SKILL.md` skills and 16 free WHO Asia-Pacific tools across a 15-language directory. CC BY 4.0. *Checked: 2026-12-19*
 
+- **[CorpusIQ MCP Server](https://github.com/CorpusIQ/corpusiq-docs)** - Hosted remote MCP server (Streamable HTTP, OAuth 2.1) that connects AI assistants to 40+ business systems such as CRM, accounting, ads, inbox, and ecommerce, with read-only connector retrieval and source-cited answers. *Checked: 2026-12-20*
+
 ---
 
 ## Memory Systems

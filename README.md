@@ -55,6 +55,8 @@ Agent runtimes provide the execution loop, tool calling, and context management 
 
 - **[Vercel Eve](https://vercel.com/eve)** - Framework for durable backend agents on Vercel. File-based agent authoring with instructions.md, tools/, and skills/ directories. *Checked: 2026-08-16*
 
+- **[Nema OS](https://nema.build/)** - Operating system for AI coding agents that keeps Claude Code on plan across sessions and compactions without breaking working code. Proprietary, private early access. *Checked: 2026-12-26*
+
 ---
 
 ## Coding Agent IDEs

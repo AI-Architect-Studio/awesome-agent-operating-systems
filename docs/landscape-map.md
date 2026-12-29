@@ -13,7 +13,7 @@ flowchart TB
   A --> K["Swarm Topology Standards"]
   B --> B1["Hermes Agent / OpenClaw / Paperclip"]
   C --> C1["Codex / Claude Code / Cline"]
-  D --> D1["LangGraph / AutoGen / CrewAI / Mastra / Agno"]
+  D --> D1["LangGraph / Microsoft Agent Framework / CrewAI / Mastra / Agno"]
   E --> E1["MCP servers / mcp-doctor"]
   F --> F1["Letta / Zep / Mem0 / SIS Memory"]
   G --> G1["Evals / promptfoo / AgentOps"]

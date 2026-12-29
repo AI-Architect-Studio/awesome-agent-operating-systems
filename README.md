@@ -45,7 +45,7 @@ Agent runtimes provide the execution loop, tool calling, and context management 
 
 - **[OpenAI Codex](https://github.com/openai/codex)** - OpenAI's coding agent for terminal, desktop, and IDE. Parallel agents, MCP support, and cloud environments. Available via ChatGPT Plus/Pro. *Checked: 2026-08-16*
 
-- **[Hermes Agent](https://hermes-agent.org/)** - Open-source persistent agent by Nous Research with learning loop, skill creation, and multi-platform messaging (Telegram, Discord, Slack). MIT licensed, runs on-prem. *Checked: 2026-08-16*
+- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** - Open-source persistent agent by Nous Research with learning loop, skill creation, and multi-platform messaging (Telegram, Discord, Slack). MIT licensed, runs on-prem. *Checked: 2026-08-16*
 
 - **[OpenCode](https://opencode.ai/)** - Open-source terminal/desktop coding agent. Model-agnostic, LSP-enabled, supports 75+ LLM providers. 195k+ GitHub stars. *Checked: 2026-08-16*
 
@@ -161,7 +161,6 @@ Tools and resources for building agents.
 
 - **[AgentPlaybooks](https://github.com/matebenyovszky/agentplaybooks)** - Independent agent storage: one place for persona, instructions, skills, MCP, memory, and secrets vault under your control — portable across hosts. MIT. *Checked: 2026-09-29*
 
-- **[Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API)** - Self-hosted gateway for calling existing local coding agents from OpenAI, Anthropic, or Gemini SDKs, with scoped keys and operator approvals. Apache-2.0. *Checked: 2026-11-22*
 
 ---
 

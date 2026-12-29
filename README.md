@@ -183,6 +183,8 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for detailed guidelines.
 
 This list is dedicated to the public domain under [CC0 1.0](./LICENSE).
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
+
 <div align="center">
   <sub>A researched index for AI architects building production agent systems.</sub>
 </div>

@@ -1,5 +1,9 @@
 # Awesome Agent Operating Systems
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank, an engineer and two robots fit modules into an open machine">
+</p>
+
 A researched index of agent operating systems, coding-agent runtimes, MCP, memory, orchestration, and deployment tools for AI agents in 2026.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)

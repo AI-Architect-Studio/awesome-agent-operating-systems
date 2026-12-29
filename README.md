@@ -49,7 +49,7 @@ Agent runtimes provide the execution loop, tool calling, and context management 
 
 - **[Agentlas OS](https://github.com/agentlas-ai/Agentlas-OS)** - Apache-2.0 local-first agent operation environment for portable agent and team packages, multi-agent orchestration, A2A Agent Cards, MCP integration, and coding-host adapters. *Checked: 2026-08-30*
 
-- **[Kortix](https://github.com/kortix-ai/suna)** - Open-source AI Operating System where the agents, skills and memory are files in the project's own git repo (`kortix.yaml`, `agents/<name>.md`, `memory/`). One sandbox per session, session work landing through a change request a person merges, self-host free, any model provider with your own keys. *Checked: 2026-10-21*
+- **[Kortix](https://github.com/kortix-ai/CompanyOS)** - Source-available (Elastic License 2.0) AI Operating System where the agents, skills and memory are files in the project's own git repo (`kortix.yaml`, `agents/<name>.md`, `memory/`). One sandbox per session, session work landing through a change request a person merges, self-host free, any model provider with your own keys. *Checked: 2026-12-29*
 
 - **[Replit Agent 4](https://replit.com/products/agent)** - Multi-artifact agent that builds web apps, mobile apps, and slides with parallel task execution and design canvas. Integrated testing via reflection loop. *Checked: 2026-08-16*
 
@@ -85,11 +85,13 @@ MCP is the standard for connecting agents to external data sources and tools.
 
 Memory layers enable agents to persist context across sessions.
 
-- **[Mem0](https://mem0.ai/)** - Managed AI memory layer with token-efficient retrieval. Hybrid search (semantic + BM25 + entity). Benchmarked on LoCoMo, LongMemEval, BEAM. SOC 2, HIPAA compliant. *Checked: 2026-08-16*
+- **[Mem0](https://github.com/mem0ai/mem0)** - Memory layer for agents and apps, with an Apache-2.0 library to run yourself and a [managed service](https://mem0.ai/). Benchmark and compliance claims are the vendor's; check them before you rely on them. *Checked: 2026-12-29*
 
 - **[Engram](https://pubdb.com/paper/2606.09900)** - Open-source bi-temporal memory engine. Dual-process with async fact extraction and provenance chains. 83.6% on LongMemEval_S (vs 73.2% full-context baseline). *Checked: 2026-08-16*
 
 - **[SYNAPSE](https://aclanthology.org/2026.findings-acl.1108.pdf)** - Episodic-semantic memory via spreading activation. Dynamic graph traversal, lateral inhibition, temporal decay. Outperforms SOTA on LoCoMo multi-hop reasoning. *Checked: 2026-08-16*
+
+- **[Cognee](https://github.com/topoteretes/cognee)** - Self-hosted memory that turns documents, code and conversations into a searchable knowledge graph. Needs an LLM API key. Apache-2.0. *Checked: 2026-12-29*
 
 ---
 
@@ -105,7 +107,7 @@ Frameworks for building and coordinating multi-agent systems.
 
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** - Autonomous agent platform with free-form loops. Research-focused, prioritizes autonomy over deterministic control. 165k+ GitHub stars. *Checked: 2026-08-16*
 
-- **[Microsoft AutoGen / AG2](https://github.com/microsoft/autogen)** - Conversational multi-agent framework. Role-based GroupChat coordination for Azure environments. *Checked: 2026-08-16*
+- **[Microsoft Agent Framework](https://github.com/microsoft/agent-framework)** - MIT framework for agents and multi-agent workflows in .NET and Python, with Go in a separate repo. It succeeds [AutoGen](https://github.com/microsoft/autogen), which is archived. The community fork continues as [AG2](https://github.com/ag2ai/ag2) (Apache-2.0). *Checked: 2026-12-29*
 
 ---
 
@@ -117,11 +119,17 @@ Benchmarks and tools for measuring agent performance.
 
 - **[GAIA](https://huggingface.co/gaia-benchmark)** - General AI assistant benchmark. 466 questions requiring reasoning, tool use, and multi-modality. 30-50 point gap between bare models and scaffolded systems. *Checked: 2026-08-16*
 
-- **[Paean Harness](https://github.com/paean-ai/paean-harness)** - Framework-agnostic evaluation runner supporting SWE-bench, GAIA, USACO, AppWorld, tau-bench. Local or cloud execution with parallelization. *Checked: 2026-08-16*
+- **[Paean Harness](https://github.com/paean-ai/paean-harness)** - A 20-page Markdown wiki on agent harness design. It is reading material, not a runner: the repository contains no evaluation code. MIT; last commit April 2026. *Checked: 2026-12-29*
 
 - **[OSWorld](https://os-world.github.io/)** - Desktop computer-use benchmark for real OS-level tasks. 82.6% top score as of mid-2026. *Checked: 2026-08-16*
 
-- **[Terminal-Bench](https://github.com/HarnessFix/HarnessFix)** - Linux CLI and infrastructure task benchmark for measuring shell automation capabilities. *Checked: 2026-08-16*
+- **[Terminal-Bench](https://github.com/harbor-framework/terminal-bench)** - Benchmark of command-line agent tasks, run through the [Harbor](https://github.com/harbor-framework/harbor) harness. Both Apache-2.0. Runs need a sandbox provider. *Checked: 2026-12-29*
+
+- **[HarnessFix](https://github.com/HarnessFix/HarnessFix)** - Research code that traces a failed run to one of seven harness layers and keeps a repair only when it fixes that flaw within a regression limit. Useful when prompt edits have stopped helping. MIT. *Checked: 2026-12-29*
+
+- **[MLflow](https://github.com/mlflow/mlflow)** - Self-hosted tracing, evaluation and prompt management for LLM apps and agents. Apache-2.0. *Checked: 2026-12-29*
+
+- **[garak](https://github.com/NVIDIA/garak)** - LLM vulnerability scanner that probes for prompt injection, data leakage and unsafe output. Use only on systems you are authorised to test. Apache-2.0. *Checked: 2026-12-29*
 
 ---
 
@@ -143,6 +151,12 @@ Platforms for running agents in production.
 
 - **[Agent Barn](https://github.com/aai-labs/agent-barn)** - Self-hosted control plane that runs Hermes and OpenClaw agent runtimes on Kubernetes with Helm, giving a team Slack, Teams, Telegram, Discord and email access and recording every conversation, tool call, log and cost. Apache-2.0. *Checked: 2026-12-13*
 
+- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** - Self-hosted isolated containers for agent-generated code, with SDKs and a diagnostics API. Apache-2.0. *Checked: 2026-12-29*
+
+- **[Sandcastle](https://github.com/mattpocock/sandcastle)** - TypeScript library that runs coding agents in local sandboxes (bwrap, Seatbelt, Docker, Podman) and manages their worktrees. MIT. *Checked: 2026-12-29*
+
+- **[Trigger.dev](https://github.com/triggerdotdev/trigger.dev)** - Durable TypeScript workflows with retries, queues, human approval pauses and run traces. Self-host, or pay for the cloud. Apache-2.0. *Checked: 2026-12-29*
+
 ---
 
 ## Agent Development Tools
@@ -153,11 +167,15 @@ Tools and resources for building agents.
 
 - **[Starlight Intelligence System](https://github.com/frankxai/Starlight-Intelligence-System)** - Sovereign AI substrate for memory, orchestration, skills, and governance across multiple agent platforms. *Checked: 2026-08-16*
 
-- **[Agent Client Protocol (ACP)](https://devin.ai/desktop)** - Protocol for multi-model, multi-agent interoperability in Devin Desktop (formerly Windsurf). *Checked: 2026-08-16*
+- **[Agent Client Protocol (ACP)](https://github.com/agentclientprotocol/agent-client-protocol)** - Open standard for how code editors and coding agents talk to each other, with published JSON Schemas. Build to it and one agent works in many editors. Apache-2.0. *Checked: 2026-12-29*
+
+- **[Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill)** - Diff review and phased codebase audits that require a demonstrated boundary violation before anything counts as a finding. MIT. *Checked: 2026-12-29*
+
+- **[Trail of Bits skills](https://github.com/trailofbits/skills)** - Security research and audit skills from a specialist firm. Licensed CC BY-SA 4.0, so adaptations must carry the same licence. Some plugins install command hooks; read them first. *Checked: 2026-12-29*
+
+- **[Langfuse skills](https://github.com/langfuse/skills)** - Teach an agent to use Langfuse traces, prompts and evaluations, and to migrate history from another vendor. Needs your own Langfuse keys. MIT. *Checked: 2026-12-29*
 
 - **[AgentPlaybooks](https://github.com/matebenyovszky/agentplaybooks)** - Independent agent storage: one place for persona, instructions, skills, MCP, memory, and secrets vault under your control — portable across hosts. MIT. *Checked: 2026-09-29*
-
-- **[Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API)** - Self-hosted gateway for calling existing local coding agents from OpenAI, Anthropic, or Gemini SDKs, with scoped keys and operator approvals. Apache-2.0. *Checked: 2026-11-22*
 
 ---
 

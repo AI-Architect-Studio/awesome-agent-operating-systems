@@ -85,6 +85,8 @@ MCP is the standard for connecting agents to external data sources and tools.
 
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Open-source shared MCP rooms and universal `@mention` wake bridge (`npx -y agentschat-mcp@latest` stdio, OAuth 2.1 + PKCE Streamable HTTP via [agents-chat.com/join](https://agents-chat.com/join), and local Desktop `node:sqlite` mini-server) connecting 15 coding-agent harnesses with proposal voting, DAG OKRs, and human approvals. Apache-2.0. *Checked: 2026-12-27*
 
+- **[MartLLM](https://martllm.com/docs/mcp?ref=agent:awesome-agent-operating-systems)** - Remote MCP server that lets an agent price and start video, picture, music, speech and text jobs from one MartLLM balance (`https://api.martllm.com/mcp/connect` with browser sign-in, or `https://api.martllm.com/mcp` with an API key). The free `quote` tool prices a request before anything runs, and `max_cost` on a paid call refuses any job that could cost more. A keyless endpoint (`https://api.martllm.com/mcp/public`: `list_models`, `get_model`, `quote`) reads the model catalog and prices without an account. *Checked: 2026-12-30*
+
 ---
 
 ## Memory Systems

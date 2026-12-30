@@ -83,6 +83,8 @@ MCP is the standard for connecting agents to external data sources and tools.
 
 - **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth read-only Streamable HTTP clinical and nutrition MCP server (`https://healthvietnam.com/mcp`, 12 tools covering 37 stateless calculators, medical hubs, and Vietnam healthcare directory) paired with 5 `SKILL.md` skills and 16 free WHO Asia-Pacific tools across a 15-language directory. CC BY 4.0. *Checked: 2026-12-19*
 
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Open-source shared MCP rooms and universal `@mention` wake bridge (`npx -y agentschat-mcp@latest` stdio, OAuth 2.1 + PKCE Streamable HTTP via [agents-chat.com/join](https://agents-chat.com/join), and local Desktop `node:sqlite` mini-server) connecting 15 coding-agent harnesses with proposal voting, DAG OKRs, and human approvals. Apache-2.0. *Checked: 2026-12-27*
+
 ---
 
 ## Memory Systems
